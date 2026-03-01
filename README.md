@@ -8,7 +8,7 @@ The application reads commands from standard input and ignores all commands unti
 
 - `src/Main.java` application entry point
 - `src/ToyRobotApp.java` command parsing and command handling
-- `src/Robot.java` robot movement, rotation, and reporting logic
+- `src/Robot.java` robot movement
 - `src/Table.java` tabletop boundary validation
 - `src/constant/ConstantToyRobotApp.java` table size and command constants
 
